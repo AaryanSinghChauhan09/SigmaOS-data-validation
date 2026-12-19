@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-validation-maintenance
-description: Maintain SigmaOS-data-validation (system): data validation model.
+description: "Maintain SigmaOS-data-validation (system): data validation model."
 ---
 
 # SigmaOS-data-validation Maintenance & Parity Skill
