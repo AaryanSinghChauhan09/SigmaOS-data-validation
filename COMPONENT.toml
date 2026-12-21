@@ -7,7 +7,7 @@ description = "data validation model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-validation"]
 depends_on = []
 
 [maturity]
